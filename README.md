@@ -1,0 +1,1 @@
+# purple-team-active-directory-lab
